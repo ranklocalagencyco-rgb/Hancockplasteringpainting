@@ -7,11 +7,11 @@ heroImage: "hancock-plasterer-skim-coat"
 tags: ["rendering", "exterior-painting", "advice"]
 ---
 
-Exterior work lives and dies by the weather. Render and masonry paint both need dry, mild conditions to cure and bond properly. Get the timing wrong and you'll be redoing it sooner than you'd like.
+In the UK, **April to September** is usually the best time for [rendering](/services/rendering/) and [exterior painting](/services/exterior-painting/). Look for a few mild, dry days so the wall can dry out before work starts and the new finish has time to cure.
 
-## The sweet spot: late spring to early autumn
+## When is the best time to render a house?
 
-In the UK, the best window for [exterior painting](/services/exterior-painting/) and [rendering](/services/rendering/) runs from roughly **April to September**. You're after:
+Check the forecast for the days after the job as well as the day the render goes on. Here’s what we look for when we book exterior work.
 
 - Daytime temperatures **above 8–10°C** (and ideally not above the high 20s)
 - **Dry weather** for several days before and after. Surfaces must be dry going on, and the coating needs time to cure before rain
