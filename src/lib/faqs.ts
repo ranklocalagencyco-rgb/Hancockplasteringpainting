@@ -26,7 +26,7 @@ const SERVICE_FAQS: Record<string, QA[]> = {
   ],
   skimming: [
     { q: 'What is the difference between skimming and plastering?', a: `Skimming applies a thin 2–3mm finishing coat over a sound existing surface for a smooth, flat finish, whereas full plastering builds up backing coats first. We carry out both across ${REGION}.` },
-    { q: 'Can you skim over Artex or textured ceilings?', a: 'Yes. We regularly skim over Artex and textured surfaces to leave a smooth, modern finish that is ready for paint.' },
+    { q: 'Can you skim over Artex or textured ceilings?', a: 'Some older textured coatings can contain asbestos. If the material is unknown or suspected to contain asbestos, do not disturb it. Have it assessed by a competent asbestos professional before work. We can advise whether skimming is suitable once the surface is known to be safe to work on.' },
     { q: 'How much does it cost to skim a room?', a: `Skimming is quoted at a fixed price based on the area and condition of the walls or ceiling. Call ${PHONE} for a free quote with no obligation.` },
     { q: 'How long does a skim coat take to dry?', a: 'A skim coat usually dries within two to seven days depending on conditions and ventilation. We let you know exactly when it can be decorated.' },
     { q: 'Will skimming fix cracks and uneven walls?', a: 'Skimming flattens minor imperfections and fine cracks. Larger damage may need patching or a backing coat first, which we assess and include in your quote.' },

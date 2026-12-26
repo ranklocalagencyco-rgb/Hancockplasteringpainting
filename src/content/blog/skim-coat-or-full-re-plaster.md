@@ -15,7 +15,7 @@ When walls look tired, cracked or uneven, the fix is one of two jobs: a **skim c
 
 Common skimming jobs:
 
-- Smoothing over old textured or Artex finishes
+- Smoothing a textured finish that has been confirmed safe to work on
 - Tidying walls after wallpaper removal
 - Refreshing surfaces before a repaint
 
@@ -30,9 +30,11 @@ You probably need re-plastering if:
 - Sections are crumbling, bulging or damp-damaged
 - The wall is significantly out of true
 
-## A quick test you can do
+## A quick check for ordinary plaster
 
-Gently tap across the wall with your knuckles. A solid, dull sound means the plaster is still bonded and can likely be skimmed. A **hollow, drum-like sound** means it's blown and needs hacking off and re-plastering.
+Some older textured coatings, including Artex, can contain asbestos. If you're unsure what a surface contains or suspect asbestos, do not disturb it. Arrange an assessment by a competent asbestos professional before any work. See [HSE guidance on identifying asbestos](https://www.hse.gov.uk/asbestos/introduction/identifying-asbestos-and-its-condition.htm).
+
+On ordinary plaster known to be safe, gently tap across the wall with your knuckles. A solid, dull sound means the plaster is still bonded and can likely be skimmed. A **hollow, drum-like sound** means it's blown and needs hacking off and re-plastering.
 
 ## Still not sure?
 
